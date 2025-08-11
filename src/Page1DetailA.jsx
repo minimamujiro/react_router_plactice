@@ -1,0 +1,16 @@
+import { useLocation } from "react-router-dom";
+
+export const Page1DetailA = () => {
+  const { state } = useLocation();
+  console.log(state);
+  return (
+    <>
+      <div>
+        <h1>Page1DetailAのページです</h1>
+         {/* {state.map((a) => (
+          <p>{a}</p>
+        ))} */}
+      </div>
+    </>
+  );
+};
